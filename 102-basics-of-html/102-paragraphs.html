@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Paragraphs Documentation</title>
+</head>
+<body>
+
+  <!-- 
+    HTML PARAGRAPHS OVERVIEW:
+    - The <p> tag defines a block of text (a paragraph).
+    - It is a block-level element: it always starts on a new line and takes up the full width available.
+    - Browsers automatically add top and bottom margin (empty space) around each <p> element.
+    - Never use empty <p></p> tags to create vertical spacing; use CSS margin or padding instead.
+  -->
+
+  <h1>HTML Paragraph Examples</h1>
+
+  <!-- Basic Paragraph -->
+  <p>
+    This is a standard paragraph. Even if you press Enter inside your code editor 
+    to break lines, the browser will ignore extra line breaks and display this 
+    as one continuous block of text.
+  </p>
+
+  <!-- Whitespace Collapsing Behavior -->
+  <p>
+    HTML collapses multiple spaces     and tabs into a single space. 
+    If you need extra spacing, control it with CSS rather than hitting the spacebar repeatedly.
+  </p>
+
+  <!-- Line Breaks (<br>) Inside a Paragraph -->
+  <!-- Use <br> for line breaks that are part of the content (like poems or addresses), not to separate paragraphs. -->
+  <p>
+    123 Web Dev Street<br>
+    Tech Park, Suite 404<br>
+    Bhubaneswar, Odisha
+  </p>
+
+  <!-- Thematic Break (<hr>) Between Paragraphs -->
+  <!-- <hr> creates a horizontal rule to indicate a shift in topic or scene. -->
+  <hr>
+
+  <!-- Preformatted Text (<pre>) Alternative -->
+  <!-- When you actually want the browser to preserve exact spaces and line breaks (e.g., code snippets or ASCII art). -->
+  <pre>
+Line 1: Exact spacing is kept.
+    Line 2: Indentation is preserved.
+  </pre>
+
+</body>
+</html>
